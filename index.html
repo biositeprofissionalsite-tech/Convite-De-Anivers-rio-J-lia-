@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convite 16 Anos - Júlia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #0b0d10;
+            color: #e2e8f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Container principal estilo Web App em tela cheia */
+        .wrapper {
+            width: 100%;
+            max-width: 450px;
+            min-height: 100vh;
+            background-color: #12161a;
+            border: 3px solid #d4af37;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+        }
+
+        /* Imagem de destaque no topo */
+        .hero-image {
+            width: 100%;
+            height: 220px;
+            background-image: url('https://images.unsplash.com/photo-1579871494447-9811cf80d66c?q=80&w=1000&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            border-bottom: 3px solid #d4af37;
+        }
+
+        /* Degradê escuro sobre a imagem do topo */
+        .hero-image::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 60%;
+            background: linear-gradient(transparent, #12161a);
+        }
+
+        /* Conteúdo do convite */
+        .content {
+            padding: 30px 25px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            text-align: center;
+        }
+
+        header h1 {
+            font-family: 'Cinzel', serif;
+            color: #d4af37;
+            font-size: 2.4rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            line-height: 1.1;
+        }
+
+        header .subtitle {
+            font-size: 0.9rem;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            color: #a0aec0;
+            margin-top: 5px;
+            margin-bottom: 25px;
+        }
+
+        .divider {
+            height: 1px;
+            background: linear-gradient(to right, transparent, #d4af37, transparent);
+            margin: 20px 0;
+        }
+
+        .tag-16 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.3rem;
+            color: #ffffff;
+            letter-spacing: 3px;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+        }
+
+        /* Grid de Informações Organizadas */
+        .info-box {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .card-info {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            padding: 15px;
+            border-radius: 6px;
+            transition: transform 0.3s ease;
+        }
+
+        .card-info:hover {
+            transform: translateY(-2px);
+            background: rgba(212, 175, 55, 0.02);
+        }
+
+        .card-info h3 {
+            font-family: 'Cinzel', serif;
+            color: #d4af37;
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+        }
+
+        .card-info p {
+            font-size: 1.1rem;
+            color: #ffffff;
+            font-weight: 400;
+        }
+
+        /* Botões Interativos Modernos */
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 15px;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            padding: 16px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .btn-map {
+            background-color: #d4af37;
+            color: #0b0d10;
+            border: none;
+        }
+
+        .btn-map:hover {
+            background-color: #f1c40f;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .btn-wpp {
+            background-color: transparent;
+            color: #25d366;
+            border: 1px solid #25d366;
+        }
+
+        .btn-wpp:hover {
+            background-color: rgba(37, 211, 102, 0.1);
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.2);
+        }
+
+        footer {
+            font-size: 0.8rem;
+            color: #718096;
+            margin-top: 30px;
+            letter-spacing: 1px;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <div class="hero-image"></div>
+
+        <div class="content">
+            <header>
+                <h1>Júlia Silva</h1>
+                <p class="subtitle">de Oliveira Beco</p>
+            </header>
+
+            <div class="divider"></div>
+
+            <p class="tag-16">✨ Meu Aniversário de 16 Anos ✨</p>
+
+            <div class="info-box">
+                <div class="card-info">
+                    <h3>Data</h3>
+                    <p>Sábado, 30 de Maio de 2026</p>
+                </div>
+                <div class="card-info">
+                    <h3>Horário</h3>
+                    <p>Às 19:00 Horas</p>
+                </div>
+                <div class="card-info">
+                    <h3>Local</h3>
+                    <p>Banana Sushi — Ceilândia</p>
+                </div>
+                <div class="card-info">
+                    <h3>Traje</h3>
+                    <p>Esporte Fino / Casual Elegante</p>
+                </div>
+            </div>
+
+            <div class="btn-group">
+                <a href="https://maps.google.com/?q=Banana+Sushi+Ceilandia" target="_blank" class="btn btn-map">
+                    📍 Ver Localização no Mapa
+                </a>
+                
+                <button onclick="enviarConfirmacao()" class="btn btn-wpp">
+                    💬 Confirmar Presença via WhatsApp
+                </button>
+            </div>
+
+            <footer>
+                <p>Prepare-se para uma noite incrível com muito sushi e ótimas risadas.<br>Conto com você!</p>
+            </footer>
+        </div>
+    </div>
+
+    <script>
+        function enviarConfirmacao() {
+            const numeroTelefone = "5561994524874"; 
+            const textoMensagem = encodeURIComponent("Oi Júlia! Estou passando para confirmar minha presença no seu rodízio de aniversário de 16 anos no Banana Sushi! 🍣✨");
+            window.open(`https://api.whatsapp.com/send?phone=${numeroTelefone}&text=${textoMensagem}`, '_blank');
+        }
+    </script>
+
+</body>
+</html>
